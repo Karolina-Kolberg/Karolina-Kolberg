@@ -7,5 +7,7 @@ Data analyst based in the Triangle, NC. I'm building a portfolio focused on loca
 **Open to:** junior data analyst, BI analyst, and analytics associate roles in Raleigh, Cary, Durham, and RTP.
 
 Location: Morrisville, NC
+
 Linkedin: linkedin.com/in/kolbergkarolina
+
 Email: kolberg.karolina@gmail.com
